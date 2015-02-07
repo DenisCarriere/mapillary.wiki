@@ -18,6 +18,13 @@ Stable version from **PyPi**
 $ pip install mapillary
 ```
 
+
+## Compatibility
+
+Mapillary API is tested on the following Python versions:
+
+- 2.7
+
 ## How to use
 
 
