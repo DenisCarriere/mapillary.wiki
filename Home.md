@@ -26,7 +26,7 @@ $ pip install mapillary
 The Standard manual upload method requires your Mapillary credential
 
 ```bash
-$ mapillary upload <File Path> -u <Username> -e <your@email.com> -p <Password>
+$ mapillary upload "<File Path>" -u "<Username>" -e "<your@email.com>" -p "<Password>"
 ```
 
 Using environment variables you can send your Mapillary credentials safely.
@@ -42,7 +42,7 @@ Using environment variables you can send your Mapillary credentials safely.
 ```bash
 $ export $MAPILLARY_PERMISSION_HASH=<permission_hash>
 $ export $MAPILLARY_SIGNATURE_HASH=<signature_hash>
-$ mapillary upload <File Path> -u <Username>
+$ mapillary upload "<File Path>" -u "<Username>"
 ```
 
 ### Successful Upload
