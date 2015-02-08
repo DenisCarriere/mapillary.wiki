@@ -27,6 +27,32 @@ Mapillary API is tested on the following Python versions:
 
 - 2.7
 
+## Geotag Photos
+
+This process will add GPS information to all photos inside a folder correlated from a GPX Track.
+
+**WARNING** This will overwrite any existing GPS EXIF to the existing files 
+
+```bash
+$ mapillary geotag "<File Path>" --gpx "<GPX File Path>"
+```
+
+### Bearing Offset
+
+If your camera was pointed to the right (90 Degrees), you can include a `bearing` offset to correct the **GPSImageDirection**
+
+```bash
+$ mapillary geotag "<File Path>" --gpx "<GPX File Path>" --bearing 90
+```
+
+### Time Offset
+
+If the **Timestamp** of your GPS and camera are not in sync, you can include a `time` offset (Seconds) to adjust the **GPSDateTime**.
+
+```bash
+$ mapillary geotag "<File Path>" --gpx "<GPX File Path>" --time 2
+```
+
 ## Manual Uploads
 
 The Standard manual upload method requires your Mapillary credential
@@ -86,15 +112,18 @@ Done uploading.
 $ mapillary -h
 ```
 
-|    Parameter       |     Description     |
-|:-------------------|:--------------------|
-| `command`          | Mapillary API       |
-| `-i`, `--input`    | Input: File Path    |
-| `-o`, `--out`      | Output: File Path   |
-| `-e`, `--email`    | Mapillary: email    |
-| `-u`, `--username` | Mapillary: username |
-| `-p`, `--password` | Mapillary: password |
-| `-h`, `--help`     | Help File           |
+|    Parameter       |     Description      |
+|:-------------------|:---------------------|
+| `command`          | Mapillary API        |
+| `-i`, `--input`    | Input: File Path     |
+| `-o`, `--out`      | Output: File Path    |
+| `-e`, `--email`    | Mapillary: Email     |
+| `-u`, `--username` | Mapillary: Username  |
+| `-p`, `--password` | Mapillary: Password  |
+| `-g`, `--gpx`      | GPX Track: File Path |
+| `-b`, `--bearing`  | GPX: Bearing offset  |
+| `-t`, `--time`     | GPX: Time offset     |
+| `-h`, `--help`     | Help File            |
 
 [Python tools for Mapillary]: https://github.com/mapillary/mapillary_tools/tree/master/python
 [@Mapillary]: https://twitter.com/mapillary
