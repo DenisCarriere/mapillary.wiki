@@ -26,8 +26,6 @@ Mapillary API is tested on the following Python versions:
 
 - 2.7
 
-***
-
 ## Command Line Interface
 
 ```bash
@@ -46,6 +44,8 @@ $ mapillary -h
 | `-b`, `--bearing`  | GPX: Bearing offset  |
 | `-t`, `--time`     | GPX: Time offset     |
 | `-h`, `--help`     | Help File            |
+
+***
 
 ## Geotag Photos
 
