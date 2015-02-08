@@ -62,6 +62,8 @@ $ mapillary upload "<File Path>" -u "<Username>" \
 -e "<your@email.com>" -p "<Password>"
 ```
 
+### Using Environment Variables
+
 Using environment variables you can send your Mapillary credentials safely.
 
 1. Connect the the following URL for to retrieve the **Hashes**.
@@ -78,7 +80,7 @@ $ export $MAPILLARY_SIGNATURE_HASH=<signature_hash>
 $ mapillary upload "<File Path>" -u "<Username>"
 ```
 
-## Successful Upload
+### Successful Upload
 
 A typical successful upload will look like the following:
 
